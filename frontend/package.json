@@ -1,0 +1,1 @@
+{"name":"paper-studio-web","private":true,"type":"module","scripts":{"build":"vite build","dev":"vite build --watch","test:layout":"npm run build && node layout.test.js"},"dependencies":{"react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"playwright-core":"^1.66.1","vite":"^8.4.6"}}
